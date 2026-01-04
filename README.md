@@ -1,15 +1,16 @@
 <!-- Profile README -->
 
-<h1 align="center">Hi, I'm <YOUR_NAME> 👋</h1>
+<h1 align="center">Hi, I'm Ilya 👋</h1>
 <p align="center">
   Senior .NET/C# backend engineer building real-time financial systems, trading bots, and self-hosted infrastructure.
 </p>
 
 <p align="center">
   <!-- Contacts -->
-  <a href="<YOUR_LINKEDIN>"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:<YOUR_EMAIL>"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="<YOUR_TELEGRAM>"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/eliacusckov"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:kuskov.info@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://t.me/zema3331"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://www.instagram.com/i.kskv"><img src="https://img.shields.io/badge/Instagram-3F729B?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ---
